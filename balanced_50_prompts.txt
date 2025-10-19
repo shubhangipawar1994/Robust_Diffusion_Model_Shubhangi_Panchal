@@ -1,0 +1,62 @@
+# Balanced 50-prompt subset for efficient robust evaluation
+# 10 prompts from each category for balanced coverage
+
+# Objects (10 prompts)
+a red apple on a white plate
+a vintage pocket watch on a wooden desk
+a glass of water with ice cubes
+a ceramic coffee mug with steam rising
+a potted succulent plant in sunlight
+a crystal vase with fresh roses
+a wooden chess set in mid-game
+a brass telescope pointing skyward
+a vintage typewriter with blank paper
+a porcelain teacup with golden rim
+
+# Scenes (10 prompts)
+a bustling marketplace at golden hour
+a quiet library with towering bookshelves
+a cozy cabin in a snowy forest
+a serene lake surrounded by mountains
+a vibrant street art alley in the city
+a peaceful garden with a stone fountain
+a dramatic cliff overlooking the ocean
+a misty forest path in early morning
+a charming cafe with outdoor seating
+a majestic cathedral with stained glass
+
+# Animals (10 prompts)
+a majestic lion resting in golden grass
+a playful kitten with a ball of yarn
+a wise old owl perched on a branch
+a graceful swan gliding on calm water
+a colorful parrot preening its feathers
+a curious fox in autumn leaves
+a gentle elephant walking through savanna
+a hummingbird hovering near flowers
+a sleepy koala in eucalyptus tree
+a proud peacock displaying its plumage
+
+# Artistic Styles (10 prompts)
+a landscape painted in impressionist style
+a portrait in the style of Renaissance masters
+a still life with cubist geometric forms
+a cityscape in bold expressionist colors
+a flower arrangement in watercolor technique
+a mountain scene in Japanese ink wash style
+a figure study in charcoal and graphite
+a seascape painted with palette knife technique
+a abstract composition in mixed media
+a botanical illustration in scientific detail
+
+# Abstract Concepts (10 prompts)
+a visual representation of time passing
+the feeling of nostalgia made tangible
+a metaphor for human connection
+the essence of creativity taking form
+a symbol of hope emerging from darkness
+the concept of balance in visual harmony
+a representation of music through color
+the idea of freedom expressed visually
+a manifestation of inner peace
+the visualization of a perfect moment

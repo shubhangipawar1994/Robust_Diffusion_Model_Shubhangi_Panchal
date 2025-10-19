@@ -1,0 +1,209 @@
+# Objects (40 prompts)
+a red apple on a white plate
+a vintage pocket watch on a wooden desk
+a glass of water with ice cubes
+a leather-bound book with golden edges
+a ceramic coffee mug with steam rising
+a silver fork and knife on a napkin
+a potted succulent plant in sunlight
+a pair of worn leather boots
+a collection of colorful pencils in a jar
+a handwritten letter on aged paper
+a crystal vase with fresh roses
+a bronze compass on nautical charts
+a wooden chess set in mid-game
+a silk scarf draped over a chair
+a brass telescope pointing skyward
+a marble sculpture of clasped hands
+a vintage typewriter with blank paper
+a wicker basket filled with fruit
+a porcelain teacup with golden rim
+a stack of old hardcover novels
+a glass fishbowl with swimming goldfish
+a metal lantern casting warm light
+a wooden violin resting on sheet music
+a ceramic bowl of fresh strawberries
+a brass key on a velvet cushion
+a silver mirror reflecting candlelight
+a bamboo fountain pen on parchment
+a clay pot with blooming orchids
+a copper kettle whistling steam
+a linen tablecloth with embroidered flowers
+a glass snow globe with miniature village
+a wooden rocking chair by the fireplace
+a metal wind chime in gentle breeze
+a ceramic dinner plate with intricate pattern
+a leather journal with brass clasp
+a crystal chandelier sparkling light
+a woven tapestry hanging on wall
+a wooden picture frame with family photo
+a glass pitcher filled with lemonade
+a silk pillow with golden tassels
+
+# Scenes (40 prompts)
+a futuristic city skyline at dusk
+a peaceful mountain lake at sunrise
+a bustling marketplace in Morocco
+a cozy cabin in a snowy forest
+a lighthouse on a rocky cliff during storm
+a field of sunflowers under blue sky
+a narrow alley in an old European town
+a desert oasis with palm trees
+a train station platform at midnight
+a cherry blossom park in spring
+a medieval castle on rolling hills
+a tropical beach with crystal waters
+a foggy forest path in autumn
+a vibrant coral reef underwater
+a rustic farmhouse with flower garden
+a city street during gentle rainfall
+a mountain village in the Alps
+a serene Japanese zen garden
+a bustling food market in Bangkok
+a quiet library with towering bookshelves
+a vintage diner on Route 66
+a moonlit cemetery with ancient tombstones
+a colorful flower market in Amsterdam
+a peaceful monastery in the mountains
+a modern art gallery with sculptures
+a traditional tea ceremony room
+a busy harbor with sailing boats
+a snow-covered pine forest
+a rooftop garden overlooking the city
+a quaint bookshop on cobblestone street
+a dramatic canyon with red rocks
+a peaceful pond with lily pads
+a historic bridge over flowing river
+a cozy reading nook by the window
+a vibrant street festival with dancers
+a misty waterfall in tropical jungle
+a quiet church with stained glass windows
+a bustling train station during rush hour
+a serene lakeside cabin at twilight
+a colorful hot air balloon festival
+
+# Animals (40 prompts)
+a golden retriever running in a park
+a majestic eagle soaring over mountains
+a playful kitten with a ball of yarn
+a wise old owl perched on a branch
+a colorful parrot in tropical rainforest
+a graceful swan gliding on calm water
+a curious squirrel holding an acorn
+a monarch butterfly on a flower
+a peaceful cow grazing in green meadow
+a family of ducks swimming in pond
+a proud lion resting under acacia tree
+a gentle elephant walking through savanna
+a sleek dolphin jumping from ocean waves
+a fluffy rabbit hopping in garden
+a striped zebra drinking at waterhole
+a majestic horse galloping freely
+a wise turtle sunbathing on log
+a playful otter floating on its back
+a colorful toucan in rainforest canopy
+a graceful deer standing in clearing
+a fierce tiger prowling through jungle
+a cute penguin sliding on ice
+a busy bee collecting nectar from flowers
+a patient heron fishing in shallow water
+a curious fox exploring autumn woods
+a mighty bear catching salmon in river
+a gentle giraffe reaching for leaves
+a sleek cheetah resting in shade
+a wise pelican perched on pier
+a playful seal basking on rocky shore
+a colorful chameleon on tree branch
+a majestic whale breaching ocean surface
+a tiny hummingbird hovering at feeder
+a proud peacock displaying colorful plumage
+a lazy cat napping in sunny window
+a energetic dog playing fetch in yard
+a graceful flamingo standing in water
+a curious raccoon washing food in stream
+a noble wolf howling at full moon
+a gentle lamb frolicking in meadow
+
+# Artistic styles (40 prompts)
+a surrealist painting of floating islands
+an impressionist garden scene with soft light
+a cubist portrait with geometric shapes
+a watercolor landscape of rolling hills
+an art nouveau poster with flowing lines
+a minimalist composition in black and white
+a baroque still life with dramatic shadows
+a pointillist seascape with tiny dots
+an abstract expressionist burst of colors
+a renaissance portrait with golden ratio
+a pop art interpretation of soup cans
+a fauvism landscape with bold colors
+a dadaist collage of newspaper clippings
+a romanticism painting of stormy seas
+a realism portrait of working hands
+a constructivist poster with red triangles
+a futurism painting of speeding trains
+a expressionism self-portrait with distortion
+a neoclassicism sculpture of Greek goddess
+a symbolism painting of mysterious forest
+a post-impressionism starry night sky
+a modernism architectural drawing
+a conceptual art installation piece
+a photorealism painting of city reflection
+a neo-gothic cathedral illustration
+a art deco geometric pattern design
+a primitive art cave painting scene
+a hyperrealism close-up of water droplets
+a abstract geometric composition
+a graffiti mural on urban brick wall
+a traditional Japanese woodblock print
+a medieval illuminated manuscript page
+a vintage travel poster design
+a comic book style superhero illustration
+a stained glass window pattern
+a folk art quilt design
+a digital glitch art portrait
+a steampunk mechanical contraption
+a psychedelic 1960s concert poster
+a mosaic tile pattern design
+
+# Abstract concepts (40 prompts)
+an illustration of the concept of time
+a visual representation of musical harmony
+the embodiment of childhood memories
+a depiction of the feeling of nostalgia
+the visualization of mathematical infinity
+an artistic interpretation of silence
+the essence of a summer breeze
+a metaphor for human connection
+the spirit of adventure and exploration
+the dance between light and shadow
+the weight of responsibility visualized
+a representation of creative inspiration
+the feeling of being lost in thought
+the concept of hope as a flame
+the visualization of emotional turbulence
+a metaphor for breaking free from chains
+the essence of peaceful meditation
+a representation of the flow of time
+the feeling of standing at crossroads
+the concept of wisdom as an ancient tree
+the visualization of pure joy
+a metaphor for the weight of secrets
+the essence of determination as mountain
+a representation of love as intertwined paths
+the feeling of solitude in vastness
+the concept of growth as spiral staircase
+the visualization of fear as dark maze
+a metaphor for courage as bright lighthouse
+the essence of change as shifting sands
+a representation of dreams as floating bubbles
+the feeling of wonder as starry cosmos
+the concept of memory as fading photograph
+the visualization of anger as red storm
+a metaphor for peace as still water
+the essence of curiosity as open door
+a representation of trust as bridge
+the feeling of freedom as soaring bird
+the concept of learning as growing tree
+the visualization of sadness as falling rain
+a metaphor for healing as golden sunrise
